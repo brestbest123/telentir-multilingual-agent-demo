@@ -106,7 +106,7 @@
         "transform": "lodash/{{member}}"
       }
     },
-    "outputFileTracingRoot": "/root/marketing-internal-accounts",
+    "outputFileTracingRoot": "/root/marketing-internal-accounts/generated-telentir-repos/telentir-multilingual-agent-demo",
     "enablePrerenderSourceMaps": true,
     "cacheComponents": false,
     "cacheLife": {
@@ -343,14 +343,14 @@
     "htmlLimitedBots": "[\\w-]-Google|Google-[\\w-]|Chrome-Lighthouse|Slurp|DuckDuckBot|baiduspider|yandex|sogou|bitlybot|tumblr|vkShare|quora link preview|redditbot|ia_archiver|Bingbot|BingPreview|applebot|facebookexternalhit|facebookcatalog|Twitterbot|LinkedInBot|Slackbot|Discordbot|WhatsApp|SkypeUriPreview|Yeti|googleweblight",
     "bundlePagesRouterDependencies": false,
     "configFileName": "next.config.js",
-    "repoRoot": "/root/marketing-internal-accounts",
+    "repoRoot": "/root/marketing-internal-accounts/generated-telentir-repos/telentir-multilingual-agent-demo",
     "turbopack": {
-      "root": "/root/marketing-internal-accounts"
+      "root": "/root/marketing-internal-accounts/generated-telentir-repos/telentir-multilingual-agent-demo"
     },
     "distDirRoot": ".next"
   },
   "appDir": "/root/marketing-internal-accounts/generated-telentir-repos/telentir-multilingual-agent-demo",
-  "relativeAppDir": "generated-telentir-repos/telentir-multilingual-agent-demo",
+  "relativeAppDir": "",
   "files": [
     ".next/package.json",
     ".next/routes-manifest.json",
